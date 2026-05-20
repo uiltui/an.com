@@ -1,0 +1,283 @@
+<div class="ios-lock-wrap">
+  <div class="ios-lock-screen">
+    <div class="ios-lock-status">
+      <span class="ios-lock-time-mini">9:41</span>
+      <div class="ios-dynamic-island"></div>
+      <div class="ios-lock-icons">
+        <span>▮▮▮</span>
+        <span>◉</span>
+        <span class="ios-battery">
+          <span class="ios-battery-body"><span class="ios-battery-fill"></span></span>
+          <span class="ios-battery-tip"></span>
+        </span>
+      </div>
+    </div>
+
+    <div class="ios-lock-clock">9:41</div>
+    <div class="ios-lock-date">5월 19일 월요일</div>
+
+    <div class="ios-notification-stack">
+      <div class="ios-notification">
+        <div class="ios-noti-top">
+          <div class="ios-noti-app">
+            <div class="ios-noti-icon">T</div>
+            <span>실시간 종목 알림</span>
+          </div>
+          <div class="ios-noti-time">now</div>
+        </div>
+
+        <div class="ios-noti-title">3시 급등주 공개합니다</div>
+        <div class="ios-noti-desc">
+          오늘 빠르게 확인해야 할 종목과 체크 포인트가 정리되어 있습니다.<br>
+          <strong>3초 후 채팅방으로 자동 이동</strong>합니다.
+        </div>
+
+        <div class="ios-noti-info">
+          <div class="ios-noti-item">
+            <span>공개 시간</span>
+            <strong>오후 3시</strong>
+          </div>
+          <div class="ios-noti-item">
+            <span>확인 방식</span>
+            <strong>채팅방 즉시 확인</strong>
+          </div>
+        </div>
+
+        <a href="https://t.me/+-1qq_4Kf9iQxZWE1" target="_blank" rel="noopener noreferrer" class="ios-noti-btn">
+          알림 열기
+        </a>
+      </div>
+    </div>
+
+    <div class="ios-home-indicator"></div>
+  </div>
+</div>
+
+<style>
+.ios-lock-wrap{
+  max-width:430px;
+  margin:24px auto;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI","Noto Sans KR",sans-serif;
+}
+.ios-lock-screen{
+  position:relative;
+  overflow:hidden;
+  border-radius:38px;
+  border:1px solid #d9d9de;
+  background:
+    radial-gradient(circle at top left, rgba(255,255,255,0.35), transparent 28%),
+    linear-gradient(180deg, #1b2435 0%, #354f73 42%, #6f88aa 100%);
+  box-shadow:0 20px 44px rgba(15,23,42,.18);
+  padding:10px 14px 22px;
+  min-height:760px;
+}
+.ios-lock-status{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  padding:4px 4px 0;
+}
+.ios-lock-time-mini{
+  font-size:14px;
+  font-weight:700;
+  color:#ffffff;
+}
+.ios-dynamic-island{
+  width:110px;
+  height:30px;
+  background:#000;
+  border-radius:18px;
+}
+.ios-lock-icons{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-size:12px;
+  color:#fff;
+  font-weight:700;
+}
+.ios-battery{
+  display:flex;
+  align-items:center;
+  gap:2px;
+}
+.ios-battery-body{
+  width:22px;
+  height:11px;
+  border:1.8px solid #fff;
+  border-radius:3px;
+  padding:1px;
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+}
+.ios-battery-fill{
+  display:block;
+  width:14px;
+  height:5px;
+  background:#fff;
+  border-radius:1px;
+}
+.ios-battery-tip{
+  width:2px;
+  height:6px;
+  background:#fff;
+  border-radius:1px;
+}
+.ios-lock-clock{
+  margin-top:30px;
+  text-align:center;
+  font-size:76px;
+  line-height:1;
+  font-weight:700;
+  color:#ffffff;
+  letter-spacing:-2px;
+}
+.ios-lock-date{
+  margin-top:6px;
+  text-align:center;
+  font-size:18px;
+  color:rgba(255,255,255,.92);
+  font-weight:600;
+}
+.ios-notification-stack{
+  margin-top:34px;
+}
+.ios-notification{
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  background:rgba(255,255,255,.72);
+  border:1px solid rgba(255,255,255,.45);
+  border-radius:26px;
+  padding:16px 16px 18px;
+  box-shadow:0 12px 24px rgba(15,23,42,.10);
+}
+.ios-noti-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin-bottom:12px;
+}
+.ios-noti-app{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.ios-noti-icon{
+  width:26px;
+  height:26px;
+  border-radius:8px;
+  background:#111827;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:13px;
+  font-weight:900;
+}
+.ios-noti-app span{
+  font-size:13px;
+  color:#111827;
+  font-weight:800;
+}
+.ios-noti-time{
+  font-size:12px;
+  color:#6b7280;
+  font-weight:700;
+}
+.ios-noti-title{
+  font-size:28px;
+  line-height:1.25;
+  font-weight:900;
+  color:#111827;
+  letter-spacing:-0.8px;
+  margin-bottom:10px;
+}
+.ios-noti-desc{
+  font-size:15px;
+  line-height:1.7;
+  color:#374151;
+  margin-bottom:16px;
+}
+.ios-noti-desc strong{
+  color:#0a84ff;
+  font-weight:900;
+}
+.ios-noti-info{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+  margin-bottom:16px;
+}
+.ios-noti-item{
+  padding:12px 13px;
+  border-radius:16px;
+  background:rgba(255,255,255,.72);
+  border:1px solid rgba(229,231,235,.95);
+}
+.ios-noti-item span{
+  display:block;
+  font-size:12px;
+  color:#6b7280;
+  margin-bottom:5px;
+}
+.ios-noti-item strong{
+  display:block;
+  font-size:14px;
+  color:#111827;
+  font-weight:800;
+}
+.ios-noti-btn{
+  display:block;
+  width:100%;
+  box-sizing:border-box;
+  text-align:center;
+  padding:15px 16px;
+  border-radius:18px;
+  background:#34c759;
+  color:#fff !important;
+  text-decoration:none !important;
+  font-size:16px;
+  font-weight:800;
+}
+.ios-home-indicator{
+  position:absolute;
+  left:50%;
+  bottom:8px;
+  transform:translateX(-50%);
+  width:134px;
+  height:5px;
+  border-radius:999px;
+  background:#fff;
+  opacity:.95;
+}
+@media screen and (max-width:480px){
+  .ios-lock-screen{
+    min-height:700px;
+    border-radius:30px;
+    padding:10px 12px 20px;
+  }
+  .ios-lock-clock{
+    font-size:64px;
+  }
+  .ios-lock-date{
+    font-size:16px;
+  }
+  .ios-noti-title{
+    font-size:24px;
+  }
+  .ios-noti-desc{
+    font-size:14px;
+  }
+  .ios-noti-info{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+
+<script>
+setTimeout(function(){
+  window.location.href="https://t.me/+-1qq_4Kf9iQxZWE1";
+},1000);
+</script>
